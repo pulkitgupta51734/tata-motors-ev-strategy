@@ -1,0 +1,30 @@
+metric,period,value,unit,source_id,quality
+pv_revenue,FY25,48451,INR crore,S1,audited
+pv_revenue,FY26,58465,INR crore,S1,audited
+pv_ebitda_margin,FY26,6.9,pct,S1,company reported
+pv_ebitda_margin,Q2FY26,5.8,pct,S4,secondary copy of company deck
+pv_ebitda_margin,Q2FY27,4.0,pct,S3,company reported
+pv_revenue,Q2FY27,20423,INR crore,S3,company reported
+pv_revenue_growth_yoy,Q2FY27,50.9,pct,S3,company reported
+pli_accrual,FY26,1044,INR crore,S6,secondary - verify in S2
+pli_accrual,Q2FY26,125,INR crore,S4,secondary
+pli_accrual,Q2FY27,516,INR crore,S4,secondary - call says about 500-530
+tata_ev_units,FY26,92000,units wholesale,S1,company (says over 92000)
+tata_pv_units,FY26,641600,units wholesale,S6,secondary
+pv_industry_retail,FY25,4163927,units,S7,FADA
+pv_industry_retail,FY26,4705056,units,S7,FADA
+ev_share_of_pv,FY25,2.6,pct,S8,secondary of FADA
+ev_share_of_pv,FY26,4.2,pct,S8,secondary of FADA
+tata_ev_retail_growth,FY26,35.9,pct,S8,secondary of FADA
+ev_market_growth,FY26,83.63,pct,S8,secondary of FADA
+tata_ev_vahan_share,FY26,40.2,pct,S1,company reported
+ev_market_units,Nov25,17092,units,S9,Vahan via Autocar
+ev_market_units,Nov26,33420,units,S9,Vahan via Autocar
+tata_ev_units_retail,Nov26,13611,units,S9,Vahan via Autocar
+tata_ev_growth_yoy,Nov26,89,pct,S9,Vahan via Autocar
+mahindra_ev_units,Nov25,3576,units,S9,Vahan via Autocar
+mahindra_ev_units,Nov26,7717,units,S9,Vahan via Autocar
+mg_ev_units,Nov26,5643,units,S9,Vahan via Autocar
+mg_ev_growth_yoy,Nov26,28.2,pct,S9,Vahan via Autocar
+ev_volume_mix,Q2FY27,23,pct,S5,management
+ev_revenue_share_floor,Q2FY27,33.33,pct,S5,management (greater than a third)

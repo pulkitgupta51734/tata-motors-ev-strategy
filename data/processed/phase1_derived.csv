@@ -1,0 +1,20 @@
+metric,value,formula,status
+FY26 domestic PV revenue growth %,20.67,FY26/FY25 - 1,calculated
+FY26 Tata EV mix %,14.34,EV units / PV units,calculated
+FY26 PLI as % of revenue,1.79,PLI / revenue,estimate
+FY26 EBITDA margin excluding PLI %,5.11,reported margin - PLI %,estimate
+Q2FY26 PLI as % of revenue,0.92,PLI / revenue,estimate
+Q2FY26 EBITDA margin excluding PLI %,4.88,reported margin - PLI %,estimate
+Q2FY27 PLI as % of revenue,2.53,PLI / revenue,estimate
+Q2FY27 EBITDA margin excluding PLI %,1.47,reported margin - PLI %,estimate
+FY25 EV PV retail units,108262.1,PV retail x EV share,estimate (rounded share)
+FY26 EV PV retail units,197612.35,PV retail x EV share,estimate (rounded share)
+FY26 EV market growth % (check vs 83.63),82.53,FY26/FY25 - 1,calculated
+FY25 implied Tata EV share %,54.32,FY26 share x (1+mkt g) / (1+Tata g),"rough estimate, mixed sources"
+Tata EV share Nov25 %,42.13,brand / market,calculated
+Tata EV share Nov26 %,40.73,brand / market,calculated
+Mahindra EV share Nov25 %,20.92,brand / market,calculated
+Mahindra EV share Nov26 %,23.09,brand / market,calculated
+MG EV share Nov25 %,25.75,brand / market,calculated
+MG EV share Nov26 %,16.89,brand / market,calculated
+EV / non-EV revenue per unit (at least),1.67,(rev share odds)/(volume share odds),estimate
